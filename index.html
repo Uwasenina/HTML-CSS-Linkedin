@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LinkedIn Home (Clone)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <div class="left">
+      <i class="fa-brands fa-linkedin"></i>
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input placeholder="Search"/>
+      </div>
+    </div>
+    <nav class="right">
+      <a class="nav-item active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+      <a class="nav-item"><i class="fa-solid fa-user-group"></i><span>My Network</span></a>
+      <a class="nav-item"><i class="fa-solid fa-briefcase"></i><span>Jobs</span></a>
+      <a class="nav-item"><i class="fa-regular fa-comment-dots"></i><span>Messaging</span></a>
+      <a class="nav-item"><i class="fa-regular fa-bell"></i><span>Notifications</span></a>
+      <a class="nav-item me"><img src="./assets/img1.jpg"/><span>Me</span></a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout">
+  <!-- Left column -->
+  <aside class="column left-col">
+    <div class="card profile-card">
+      <div class="cover"></div>
+      <img class="avatar" src="./assets/img1.jpg" alt="me"/>
+      <div class="meta">
+        <strong>Yvonne Uwase</strong>
+        <small>Frontend Developer · Kigali</small>
+      </div>
+      <div class="stats">
+        <div><small>Profile viewers</small><strong>57</strong></div>
+        <div><small>Post impressions</small><strong>1,204</strong></div>
+      </div>
+    </div>
+
+    <div class="card shortcuts">
+      <h3>Recent</h3>
+      <a>#webdev</a>
+      <a>#100DaysOfCode</a>
+      <a>Women Who Code</a>
+      <h3>Groups</h3>
+      <a>Rwanda Tech Community</a>
+    </div>
+  </aside>
+
+  <!-- Middle column (feed) -->
+  <main class="column feed">
+    <div class="card composer">
+      <img src="./assets/img2.jpeg" alt="me"/>
+      <input placeholder="Start a post"/>
+      <div class="row">
+        <button><i class="fa-regular fa-image"></i> Media</button>
+        <button><i class="fa-regular fa-calendar"></i> Event</button>
+        <button><i class="fa-regular fa-note-sticky"></i> Write article</button>
+      </div>
+    </div>
+
+    <article class="card post">
+      <header>
+        <img src="./assets/img3.jpeg"/>
+        <div class="by">
+          <strong>Roxane</strong>
+          <small>Author · 2h • <i class="fa-solid fa-earth-africa"></i></small>
+        </div>
+        <i class="fa-solid fa-ellipsis"></i>
+      </header>
+      <p>Just launched a clean LinkedIn clone for my assignment. Using CSS Grid + Flexbox 👩‍💻</p>
+      <img class="media" src="./assets/img4.jpg"/>
+      <footer class="post-actions">
+        <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+        <button><i class="fa-regular fa-comment"></i> Comment</button>
+        <button><i class="fa-solid fa-share"></i> Share</button>
+        <button><i class="fa-regular fa-paper-plane"></i> Send</button>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Right column -->
+  <aside class="column right-col">
+    <div class="card news">
+      <h3>LinkedIn News</h3>
+      <a><strong>Tech hiring rebounds in 2025</strong><br/><small>Top stories • 4,502 readers</small></a>
+      <a><strong>CSS skills employers love</strong><br/><small>Web Development • 2,109 readers</small></a>
+      <a><strong>Remote work trends in Africa</strong><br/><small>Workplace • 6,784 readers</small></a>
+      <button class="show-more">Show more</button>
+    </div>
+
+    <div class="card add">
+      <small>Ad · · ·</small>
+      <h4>Grow your frontend career</h4>
+      <p>Finish this assignment and share it on your profile!</p>
+      <button>Learn more</button>
+    </div>
+  </aside>
+</div>
+</body>
+</html>
